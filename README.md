@@ -1,18 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=200&section=header&text=VANITAS&fontSize=70&fontColor=C9D1D9&animation=fadeIn&fontAlignY=32&desc=Software%20Developer%20%C2%B7%20Bots%20%C2%B7%20AI%20%C2%B7%20Automation&descAlignY=55&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=200&section=header&text=VANITAS&fontSize=70&fontColor=C9D1D9&animation=fadeIn&fontAlignY=32&desc=Platform%20Builder%20%C2%B7%205%20Live%20Products%20%C2%B7%20Bots%20%C2%B7%20AI%20%C2%B7%20Automation&descAlignY=55&descAlign=50" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=650&lines=WhatsApp+Bot+Architect;AI+Agents+%26+Automation+Systems;Backend+%26+Terminal+Tooling;Language+Designer+SAL;Full-Stack+Developer" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=720&lines=Full-Stack+Platform+Builder;Creator+of+Vanitas+API+Gateway;5+Live+Products+%26+1+in+Development;WhatsApp+Bots+%26+AI+Agents;Language+Designer+SAL" alt="Typing Animation" />
 
 </div>
 
 ## About Me
 
-- 🔭 I build **WhatsApp bots**, **AI agents**, **terminal tools** and **full-stack apps**
-- 🧠 Creator of **SAL** — my own Arabic/English programming language
+- 🏗️ I build **complete platforms**, not just apps — my flagship is **Vanitas**: a production API gateway serving web, mobile, desktop & bots from one secure backend
+- 🌍 Running **5 live products** across education, religion, gaming & AI — plus **NOVA** in development (full ecosystem below)
+- 🤝 Backend & database engineer on **Arab Code** — a code-sharing platform for Arab developers, live with real users
+- 🧠 Creator of **SAL** — my own Arabic/English programming language (`npm i -g sal-lang`)
 - ⚙️ Power user of **Go · TypeScript · Python · Node.js · C++**
 - 📱 Everything I ship is built for **control, automation and real users**
 - 🇪🇬 Based in **Egypt & Qatar**
+
+## 🌌 The Vanitas Ecosystem
+
+| Platform | What it is | Stack | Status |
+|----------|------------|-------|--------|
+| 🛡️ **[Vanitas](https://vanitasx.com)** | Central API gateway — one secure API in front of every client: web, Android, iOS, Windows & bots. OAuth 2.0, RBAC, audit logs, AI, on-chain credit | `Express` `React 19` `PostgreSQL` `Go` `Python` | ✅ live |
+| 📚 **[Vanitas EDU](https://edu.vanitasx.com)** | Digital library with **1.5M+ book records**, AI teacher, 5,400 practice tests & SDKs on **npm & PyPI** | `APIs` `Python` `Go` | ✅ live |
+| 🕌 **[مصحف الشاملة](https://quran.vanitasx.com)** | Complete Quran app — recitation, tafsir, memorization, daily readings. **Web + Windows + Android**, offline-first | `Next.js` `Electron` `Capacitor` | ✅ live |
+| 🎮 **[Shadow Castle](https://dl.vanitasx.com)** | Pixel-art platformer — 6 heroes, 11 levels, Android & Windows, SHA-256 verified builds | `Game dev` `PWA` | ✅ live |
+| 🤝 **[Arab Code](https://arabcode.bmg-inc.web.id/)** | Code-sharing platform for Arab developers — I own the **backend & database** | `Collaborative` | ✅ live |
+| 🌌 **[NOVA](https://nova.vanitasx.com)** | AI, media & anime platform — streaming multi-model chat, image studio & more | `TypeScript` `AI models` | 🚧 in dev |
 
 ## Featured Projects
 
@@ -27,6 +40,7 @@
 
 ## ⚡ What I'm Building Now
 
+- 🌌 **NOVA** — bringing the AI/media platform to life (streaming multi-model chat)
 - 🧠 Expanding **svcp-ai** — my terminal AI agent in Go (tools, sessions, remote control)
 - 👑 Evolving **Salever** (sovereignx-core) — new plugin architecture & AI integrations
 - 🌍 Growing **SAL language** — compiler, docs & examples for Arabic/English web dev
@@ -40,10 +54,15 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -76,15 +95,15 @@
 
 <img src="https://github-profile-trophy.vercel.app/?username=sovereignempirex-ux&theme=onedark&no-frame=true&column=7&margin-w=10" width="100%" />
 
-</div>
-
 ## Connect With Me
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-vanitasbot.my.id-8A2BE2?style=for-the-badge&logo=googlechrome)](https://vanitasbot.my.id)
+[![Platform](https://img.shields.io/badge/Platform-vanitasx.com-8A2BE2?style=for-the-badge&logo=googlechrome)](https://vanitasx.com)
+[![Email](https://img.shields.io/badge/Email-omar@vanitasbot.my.id-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar@vanitasbot.my.id)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Owner-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/97431298191)
 [![WhatsApp Channel](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp)](https://whatsapp.com/channel/0029Vb82Y93GehEEid2Xap23)
-[![Website](https://img.shields.io/badge/Website-Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome)](https://animeplay306-dev.github.io/noho-website)
 
 </div>
 
